@@ -207,3 +207,18 @@
         {{end}}
     </division>
 {{end}}
+
+{{define "helper-row"}}
+    {{$bg := "white"}}
+    {{$font := "deja-vu-sans-mono"}}
+    {{if .Header}} {{$bg = "light-gray"}} {{$font = "helvetica-bold"}} {{end}}
+    <table-cell indent="0" border-color="medium-gray" border-width-bottom="0.5" background-color="{{$bg}}" vertical-align="middle">
+        <paragraph margin="3 4"><text-chunk font="{{if .Header}}{{$font}}{{else}}helvetica{{end}}" font-size="9" color="text">{{.Name}}</text-chunk></paragraph>
+    </table-cell>
+    <table-cell indent="0" border-color="medium-gray" border-width-bottom="0.5" background-color="{{$bg}}" vertical-align="middle">
+        <paragraph margin="3 4"><text-chunk font="{{$font}}" font-size="8" color="text">{{.Example}}</text-chunk></paragraph>
+    </table-cell>
+    <table-cell indent="0" border-color="medium-gray" border-width-bottom="0.5" background-color="{{$bg}}" vertical-align="middle">
+        <paragraph margin="3 4"><text-chunk font="{{$font}}" font-size="8" color="text">{{.Output}}</text-chunk></paragraph>
+    </table-cell>
+{{end}}

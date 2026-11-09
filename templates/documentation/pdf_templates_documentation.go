@@ -276,7 +276,6 @@ func createTplOpts(c *creator.Creator) *creator.TemplateOptions {
 			}
 			return sum
 		},
-		"now":        time.Now,
 		"strToUpper": strings.ToUpper,
 		"xmlEscape":  xmlEscapeText,
 		"createLineChart": func(name string, points int, min, max float64) string {

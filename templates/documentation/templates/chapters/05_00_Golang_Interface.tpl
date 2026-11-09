@@ -263,18 +263,9 @@ if err := c.DrawTemplate(tpl, nil, tplOpts); err != nil {
         {{template "code-block" dict "Margin" "0 0 5 0" "Code" (printf $codeBlock `{{strToUpper "sample text"}}`) "Result" (printf $codeBlock (strToUpper "sample text"))}}
 
         {{$codeBlock :=
-`<paragraph>
-    <text-chunk font="helvetica-bold" font-size="12"
-        color="#c62828">%s</text-chunk>
-</paragraph>`
-        }}
-        {{template "code-block" dict "Margin" "0 0 5 0" "Code" (printf $codeBlock `{{now.Format "Jan 02 2006"}}`) "Result" (printf $codeBlock (now.Format "Jan 02 2006"))}}
-
-        {{$codeBlock :=
 `// Create template options.
 tplOpts := &creator.TemplateOptions{
     HelperFuncMap: template.FuncMap{
-        "now": time.Now,
         "strToUpper": strings.ToUpper,
     },
 }
@@ -293,6 +284,58 @@ if err := c.DrawTemplate(tpl, nil, tplOpts); err != nil {
         <text-chunk link="url('https://pkg.go.dev/text/template#FuncMap')">text/template#FuncMap</text-chunk>
         <text-chunk color="text">.</text-chunk>
     </paragraph>
+
+    <!-- Built-in helpers -->
+    {{template "paragraph" dict "Margin" "10 0 0 0" "Font" "helvetica-bold" "Text" "Built-in helpers"}}
+
+    <paragraph margin="5 0" line-height="1.1" enable-word-wrap="true">
+        <text-chunk color="text">Every template can call the helpers below without adding them to the </text-chunk>
+        <text-chunk font="helvetica-bold" color="text">helper function map</text-chunk>
+        <text-chunk color="text">. Arithmetic helpers take their operands in expression order. Formatting, string and data helpers take the value they act on last, so it can be piped in, as in </text-chunk>
+        <text-chunk color="secondary">{{`{{.total | formatNumber 2}}`}}</text-chunk>
+        <text-chunk color="text">. Numeric arguments can be any Go integer or float type or a numeric string. Time arguments can be a time.Time or a string in RFC 3339 or 2006-01-02 form. A bad argument makes template execution fail with an error that names the template line. A helper function map entry with the name of a built-in helper replaces it.</text-chunk>
+    </paragraph>
+
+    <table columns="3" column-widths="0.2 0.55 0.25" margin="0 0 5 0">
+        {{template "helper-row" dict "Header" true "Name" "Helper" "Example" "Example" "Output" "Output"}}
+        {{template "helper-row" dict "Name" "add" "Example" `{{add 2 3}}` "Output" (add 2 3)}}
+        {{template "helper-row" dict "Name" "sub" "Example" `{{sub 10 3}}` "Output" (sub 10 3)}}
+        {{template "helper-row" dict "Name" "mul" "Example" `{{mul 4 2.5}}` "Output" (mul 4 2.5)}}
+        {{template "helper-row" dict "Name" "div" "Example" `{{div 7 2}}` "Output" (div 7 2)}}
+        {{template "helper-row" dict "Name" "mod" "Example" `{{mod 7 3}}` "Output" (mod 7 3)}}
+        {{template "helper-row" dict "Name" "round" "Example" `{{round 2 3.14159}}` "Output" (round 2 3.14159)}}
+        {{template "helper-row" dict "Name" "floor" "Example" `{{floor 2.7}}` "Output" (floor 2.7)}}
+        {{template "helper-row" dict "Name" "ceil" "Example" `{{ceil 2.1}}` "Output" (ceil 2.1)}}
+        {{template "helper-row" dict "Name" "formatNumber" "Example" `{{formatNumber 2 1234567.891}}` "Output" (formatNumber 2 1234567.891)}}
+        {{template "helper-row" dict "Name" "formatNumber" "Example" `{{formatNumber 2 "." "," 1234.5}}` "Output" (formatNumber 2 "." "," 1234.5)}}
+        {{template "helper-row" dict "Name" "formatCurrency" "Example" `{{formatCurrency "$" 2 -1234.5}}` "Output" (formatCurrency "$" 2 -1234.5)}}
+        {{template "helper-row" dict "Name" "formatPercent" "Example" `{{formatPercent 1 0.256}}` "Output" (formatPercent 1 0.256)}}
+        {{template "helper-row" dict "Name" "now" "Example" `{{now | formatTime "2006-01-02"}}` "Output" (now | formatTime "2006-01-02")}}
+        {{template "helper-row" dict "Name" "formatTime" "Example" `{{formatTime "Jan 2, 2006" "2024-03-15"}}` "Output" (formatTime "Jan 2, 2006" "2024-03-15")}}
+        {{template "helper-row" dict "Name" "parseTime" "Example" `{{parseTime "02/01/2006" "15/03/2024" | formatTime "2006-01-02"}}` "Output" (parseTime "02/01/2006" "15/03/2024" | formatTime "2006-01-02")}}
+        {{template "helper-row" dict "Name" "addDate" "Example" `{{addDate 0 1 0 "2024-01-15" | formatTime "2006-01-02"}}` "Output" (addDate 0 1 0 "2024-01-15" | formatTime "2006-01-02")}}
+        {{template "helper-row" dict "Name" "upper" "Example" `{{upper "abc"}}` "Output" (upper "abc")}}
+        {{template "helper-row" dict "Name" "lower" "Example" `{{lower "ABC"}}` "Output" (lower "ABC")}}
+        {{template "helper-row" dict "Name" "trim" "Example" `{{trim " abc "}}` "Output" (trim " abc ")}}
+        {{template "helper-row" dict "Name" "title" "Example" `{{title "hello world"}}` "Output" (title "hello world")}}
+        {{template "helper-row" dict "Name" "repeat" "Example" `{{repeat 3 "ab"}}` "Output" (repeat 3 "ab")}}
+        {{template "helper-row" dict "Name" "replace" "Example" `{{replace "-" "/" "2024-03-15"}}` "Output" (replace "-" "/" "2024-03-15")}}
+        {{template "helper-row" dict "Name" "join" "Example" `{{join ", " (array "a" "b")}}` "Output" (join ", " (array "a" "b"))}}
+        {{template "helper-row" dict "Name" "split" "Example" `{{split "," "a,b,c"}}` "Output" (split "," "a,b,c")}}
+        {{template "helper-row" dict "Name" "truncate" "Example" `{{truncate 5 "Hello world"}}` "Output" (truncate 5 "Hello world")}}
+        {{template "helper-row" dict "Name" "default" "Example" `{{default "n/a" ""}}` "Output" (default "n/a" "")}}
+        {{template "helper-row" dict "Name" "hasKey" "Example" `{{hasKey "a" (dict "a" 1)}}` "Output" (hasKey "a" (dict "a" 1))}}
+        {{template "helper-row" dict "Name" "contains" "Example" `{{contains 2 (array 1 2 3)}}` "Output" (contains 2 (array 1 2 3))}}
+        {{template "helper-row" dict "Name" "first" "Example" `{{first (array "a" "b")}}` "Output" (first (array "a" "b"))}}
+        {{template "helper-row" dict "Name" "last" "Example" `{{last (array "a" "b")}}` "Output" (last (array "a" "b"))}}
+        {{template "helper-row" dict "Name" "isEven" "Example" `{{isEven 4}}` "Output" (isEven 4)}}
+        {{template "helper-row" dict "Name" "isOdd" "Example" `{{isOdd 4}}` "Output" (isOdd 4)}}
+        {{template "helper-row" dict "Name" "ternary" "Example" `{{ternary "yes" "no" true}}` "Output" (ternary "yes" "no" true)}}
+        {{template "helper-row" dict "Name" "dict" "Example" `{{(dict "a" 1).a}}` "Output" ((dict "a" 1).a)}}
+        {{template "helper-row" dict "Name" "array" "Example" `{{index (array "x" "y") 1}}` "Output" (index (array "x" "y") 1)}}
+        {{template "helper-row" dict "Name" "extendDict" "Example" `{{(extendDict (dict "a" 1) "b" 2).b}}` "Output" ((extendDict (dict "a" 1) "b" 2).b)}}
+        {{template "helper-row" dict "Name" "makeSeq" "Example" `{{makeSeq 1 2 7}}` "Output" (makeSeq 1 2 7)}}
+    </table>
 
     <!-- Subtemplate map -->
     {{template "paragraph" dict "Margin" "10 0 0 0" "Font" "helvetica-bold" "Text" "Subtemplate map"}}
