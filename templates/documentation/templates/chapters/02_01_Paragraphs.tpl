@@ -28,6 +28,37 @@
     }}
     {{template "code-block" dict "Margin" "0 0 10 0" "Code" $codeBlock}}
 
+    <!-- line breaks and preformatted text -->
+    <paragraph margin="0 0 10 0" line-height="1.1" enable-word-wrap="true">
+        <text-chunk color="text">Text written directly inside a paragraph flows like HTML: line breaks and indentation in the template become single spaces. Use the </text-chunk>
+        <text-chunk color="secondary">{{xmlEscape "<br/>"}} </text-chunk>
+        <text-chunk color="text">tag to start a new line. Two in a row leave an empty line.</text-chunk>
+    </paragraph>
+
+    {{$codeBlock =
+`<paragraph>
+    First line<br/>
+    second line<br/><br/>
+    after an empty line
+</paragraph>`
+    }}
+    {{template "code-block" dict "Margin" "0 0 10 0" "Code" $codeBlock}}
+
+    <paragraph margin="0 0 10 0" line-height="1.1" enable-word-wrap="true">
+        <text-chunk color="text">The </text-chunk>
+        <text-chunk color="secondary">{{xmlEscape "<pre>"}} </text-chunk>
+        <text-chunk color="text">tag is a paragraph that keeps its text exactly as written. Spaces and newlines are kept, tabs advance to the next multiple of 8 columns, and a newline right after the opening tag is dropped. It takes the same children and attributes as a paragraph, except enable-wrap and drop-caps, and uses the courier font unless it or an enclosing tag sets a font.</text-chunk>
+    </paragraph>
+
+    {{$codeBlock =
+`<pre>
+if total > 100 {
+    discount = 10
+}
+</pre>`
+    }}
+    {{template "code-block" dict "Margin" "0 0 10 0" "Code" $codeBlock}}
+
     {{template "paragraph" dict "Font" "helvetica-bold" "Margin" "0 0 10 0" "Text" "Supported attributes: "}}
 
     <!-- text-align -->
