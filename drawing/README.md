@@ -7,3 +7,4 @@ objects can always be applied to the content stream directly.
 
 - [pdf_draw_shapes.go](pdf_draw_shapes.go) draws multiple shapes in a new PDF file.
 - [pdf_draw_lines.go](pdf_draw_lines.go) showcases the capabilities of creator lines.
+- [pdf_tiling_pattern_shapes.go](pdf_tiling_pattern_shapes.go) draws checkerboard, dot and diagonal hatch pattern cells and fills a rectangle, an ellipse, a polygon and a filled curve with them.
