@@ -17,6 +17,8 @@
 //
 // Compare with pdf_tag_table.go and pdf_tag_list.go, which tag the same kind
 // of content by hand.
+//
+// Run as: go run pdf_draw_tagged.go
 
 package main
 
@@ -64,7 +66,7 @@ func main() {
 	// A chapter with a long paragraph that wraps onto the next page.
 	ch := c.NewChapter("Overview")
 	p := c.NewStyledParagraph()
-	p.SetText(strings.Repeat("Sales grew in every region this quarter, led by the new product line. ", 60))
+	p.SetText(strings.Repeat("Sales grew in every region this quarter, led by the new product line. ", 120))
 	if err := ch.Add(p); err != nil {
 		log.Fatalf("Error adding paragraph: %v", err)
 	}
@@ -133,7 +135,7 @@ func productTable(c *creator.Creator) (*creator.Table, error) {
 			return nil, err
 		}
 	}
-	for i := 1; i <= 40; i++ {
+	for i := 1; i <= 60; i++ {
 		for _, text := range []string{fmt.Sprintf("Product #%d", i), fmt.Sprintf("Description #%d", i), fmt.Sprintf("$%d", i*10)} {
 			if err := addCell(text); err != nil {
 				return nil, err
