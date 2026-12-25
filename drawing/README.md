@@ -9,3 +9,4 @@ objects can always be applied to the content stream directly.
 - [pdf_draw_lines.go](pdf_draw_lines.go) showcases the capabilities of creator lines.
 - [pdf_tiling_pattern_shapes.go](pdf_tiling_pattern_shapes.go) draws checkerboard, dot and diagonal hatch pattern cells and fills a rectangle, an ellipse, a polygon and a filled curve with them.
 - [pdf_tiling_pattern_uncolored.go](pdf_tiling_pattern_uncolored.go) paints one uncolored hatch pattern in several colors with `WithColor`, next to the colored pattern made from the same cell.
+- [pdf_tiling_pattern_matrix.go](pdf_tiling_pattern_matrix.go) scales and offsets the grid of a tiling pattern with `SetMatrix`, and shows that a pattern drawn in a moved block follows the block.
