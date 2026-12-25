@@ -1,0 +1,67 @@
+{
+  "title": "Field Service Handbook",
+  "chapters": [
+    {
+      "title": "Before the Visit",
+      "paragraphs": [
+        "Every service visit starts the day before. The technician confirms the appointment with the customer, checks the work order for the equipment model and serial number, and reads the service history for the site. Most return visits happen because a part was missing or the wrong revision was brought, so the parts list is checked against the model before anything is loaded into the van.",
+        "If the work order is missing the serial number, call the customer and ask for a photo of the rating plate. Do not guess the revision from the model name alone; several models changed their control boards without changing their names."
+      ],
+      "sections": [
+        {
+          "title": "Parts and tools",
+          "paragraphs": [
+            "Load the parts listed on the work order, plus the standard kit: fuses, a spare control relay, gasket set, thermal paste and cable ties. The calibrated meter must have a sticker dated within the last twelve months. A meter past its calibration date may still read correctly, but its readings cannot be used on a compliance report.",
+            "Record the batch number of any part with a limited shelf life, such as door seals and adhesive pads, on the work order. The warranty desk needs it if the part fails within the first year."
+          ]
+        },
+        {
+          "title": "Site access",
+          "paragraphs": [
+            "Some sites require an induction before any work is done. The work order notes this under access requirements. Plan an extra thirty minutes for the first visit to a site with an induction, and bring photo identification. Hospital and food production sites often require hair nets and overshoes, which are in the blue box in every van.",
+            "If no one is on site at the agreed time, wait fifteen minutes, call the contact number twice, then log the visit as no access with the time of each call. Do not leave the equipment in a partly opened state."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "On Site",
+      "paragraphs": [
+        "Introduce yourself to the site contact, explain what will be done and how long it will take, and ask whether the equipment can be switched off now. Some customers run equipment around the clock and need time to move their stock or reroute work. Never switch off equipment that the customer has not released to you.",
+        "Before opening any panel, isolate the supply and lock it off with your own lock. Test the meter on a known live source, test the equipment terminals for absence of voltage, then test the meter again. Write the lock number on the work order."
+      ],
+      "sections": [
+        {
+          "title": "Diagnosis",
+          "paragraphs": [
+            "Start with the fault reported by the customer and reproduce it if it is safe to do so. Read the controller fault log before clearing it; the order of the codes often tells you more than the last code alone. A high pressure trip followed by a fan fault, for example, points at the condenser fan rather than the refrigerant charge.",
+            "Take photos of the wiring before disconnecting anything. Label each wire you remove with the terminal number using the printed labels in the kit. Hand-written labels smudge and are the most common cause of wiring errors on reassembly."
+          ]
+        },
+        {
+          "title": "Repair",
+          "paragraphs": [
+            "Replace only the parts the diagnosis points to. If a second fault is found while repairing the first, stop and tell the site contact before doing more work, since it may change the cost of the visit. Record both faults separately on the work order so that the second can be quoted if the customer wants to defer it.",
+            "Tighten terminals to the torque printed on the component, not by feel. Loose terminals on high current circuits overheat over weeks and fail long after the visit, and the failure is then blamed on the part that was fitted."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "After the Visit",
+      "paragraphs": [
+        "Run the equipment through one full cycle with the customer present and show them that the reported fault is gone. Remove your lock only after the panels are closed and the customer has agreed that the equipment can be energised.",
+        "Complete the work order before leaving the site. Include the readings taken, the parts used with their batch numbers, the time on site and the customer's signature. A work order completed later from memory is the main source of billing disputes."
+      ],
+      "sections": [
+        {
+          "title": "Returns and follow-up",
+          "paragraphs": [
+            "Faulty parts that are under warranty go back to the warehouse in the bag the new part came in, with the work order number written on the bag. Parts out of warranty are disposed of according to the site rules, or taken back to the depot for recycling if the site has no arrangement.",
+            "If the repair needs a follow-up visit, book it before leaving the site while the customer is present. Note on the work order which parts must be ordered and the date by which they are needed."
+          ]
+        }
+      ]
+    }
+  ]
+}
