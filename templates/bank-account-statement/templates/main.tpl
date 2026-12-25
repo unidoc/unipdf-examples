@@ -200,11 +200,11 @@
         <table columns="6" column-widths="0.075 0.1 0.405 0.14 0.14 0.14">
             {{$props := dict "BorderColor" "#000000" "BorderTopSize" 1}}
             {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "Text" "Date")}}
-            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Check&#xA;Number")}}
+            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Check\nNumber")}}
             {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "Indent" 5 "Text" "Description")}}
-            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Deposits/&#xA;Credits")}}
-            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Withdrawals/&#xA;Debits")}}
-            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Ending Daily&#xA;Balance")}}
+            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Deposits/\nCredits")}}
+            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Withdrawals/\nDebits")}}
+            {{template "table-cell-paragraph" (extendDict $props "BorderTopSize" 0 "TextAlign" "right" "Text" "Ending Daily\nBalance")}}
 
             {{range $transaction := .Transactions}}
                 {{template "table-cell-paragraph" (extendDict $props "Text" (formatTime $transaction.Date "01/02"))}}
@@ -270,11 +270,11 @@
 
         <table columns="6" column-widths="0.3 0.1 0.1 0.1 0.2 0.2" margin="20 0 0 0">
             {{$props := dict "BorderColor" "#000000" "BorderBottomSize" 1 "Indent" 5}}
-            {{template "table-cell-paragraph" (extendDict $props "Indent" 0 "Text" "Service&#xA;charge description")}}
-            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Units&#xA;used")}}
-            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Units&#xA;included")}}
-            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Excess&#xA;units")}}
-            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Service charge per&#xA;excess units ($)")}}
+            {{template "table-cell-paragraph" (extendDict $props "Indent" 0 "Text" "Service\ncharge description")}}
+            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Units\nused")}}
+            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Units\nincluded")}}
+            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Excess\nunits")}}
+            {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Service charge per\nexcess units ($)")}}
             {{template "table-cell-paragraph" (extendDict $props "TextAlign" "right" "Text" "Total service charge($)")}}
 
             {{template "table-cell-paragraph" (extendDict $props "BorderBottomSize" 3 "Indent" 0 "Text" "Transactions")}}
@@ -403,7 +403,7 @@
 
                 <table columns="4" column-widths="0.05 0.5 0.15 0.3" margin="10 0 0 0">
                     {{template "table-cell-paragraph" (extendDict $props "Colspan" 4 "Font" "helvetica-bold" "Text" "CALCULATE THE ENDING BALANCE")}}
-                    {{template "table-cell-paragraph" (extendDict $props "Colspan" 3 "Margin" "-3 0 0 0" "Text" (printf "(Part A + Part B + Part C)&#xA;This amount should be the same as the current balance shown in your check register. %s" (strRepeat ". " 13)))}}
+                    {{template "table-cell-paragraph" (extendDict $props "Colspan" 3 "Margin" "-3 0 0 0" "Text" (printf "(Part A + Part B + Part C)\nThis amount should be the same as the current balance shown in your check register. %s" (strRepeat ". " 13)))}}
                     <table-cell vertical-align="bottom">
                         <table columns="2" column-widths="0.3 0.7">
                             {{template "table-cell-paragraph" (extendDict $props "Font" "helvetica-bold" "TextAlign" "right" "Margin" "-2 0 0 0" "Text" "$ ")}}
