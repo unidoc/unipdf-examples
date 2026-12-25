@@ -82,27 +82,27 @@
     </table-cell>
     <table-cell border-width-bottom="0.5" border-width-top="0.5">
         <paragraph>
-            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Manufacturer | htmlescaper}}</text-chunk>
+            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Manufacturer}}</text-chunk>
         </paragraph>
     </table-cell>
     <table-cell border-width-bottom="0.5" border-width-top="0.5">
         <paragraph>
-            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Model | htmlescaper}}</text-chunk>
+            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Model}}</text-chunk>
         </paragraph>
     </table-cell>
     <table-cell border-width-bottom="0.5" border-width-top="0.5">
         <paragraph>
-            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.VIN | htmlescaper}}</text-chunk>
+            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.VIN}}</text-chunk>
         </paragraph>
     </table-cell>
     <table-cell border-width-bottom="0.5" border-width-top="0.5">
         <paragraph>
-            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Received | htmlescaper}}</text-chunk>
+            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Received}}</text-chunk>
         </paragraph>
     </table-cell>
     <table-cell border-width-bottom="0.5" border-width-top="0.5">
         <paragraph>
-            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Source | htmlescaper}}</text-chunk>
+            <text-chunk font="exo-regular" underline-offset="-3" underline-color="#ff4933" underline="{{.Item.Discarded}}">{{.Item.Source}}</text-chunk>
         </paragraph>
     </table-cell>
 
