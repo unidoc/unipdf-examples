@@ -129,9 +129,9 @@ func ValidateFile(inputPath string) error {
 	if err != nil {
 		return err
 	}
-	// Pass the level the application requires. Reading it back from the
-	// document is unsafe: a later revision can rewrite /Perms or the
-	// signature dictionary without touching the signed bytes.
+	// Validation enforces the stricter of this level and the /P the
+	// certifying signature was signed with. mdp.NoRestrictions enforces the
+	// certified level as is.
 	handlerDocMdp, err := sighandler.NewDocMDPHandler(inner_handler, mdp.FillFormsAndAnnots)
 	if err != nil {
 		return err
