@@ -120,7 +120,9 @@ func newElement(structureType model.StructureType) *model.KDict {
 func productTable(c *creator.Creator) (*creator.Table, error) {
 	table := c.NewTable(3)
 	table.SetMargins(0, 0, 10, 0)
-	table.SetHeaderRows(1, 1)
+	if err := table.SetHeaderRows(1, 1); err != nil {
+		return nil, err
+	}
 
 	addCell := func(text string) error {
 		p := c.NewStyledParagraph()
