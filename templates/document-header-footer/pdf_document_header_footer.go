@@ -7,6 +7,11 @@
  * hold content drawn on every page; they are executed again for each page, so
  * they can call the page helpers pageNum, totalPages and chapter.
  *
+ * chapter returns the innermost chapter whose heading was laid out on or
+ * before the page, including a heading further down the same page. Each
+ * chapter and section starts with a <page-break>, so the running header names
+ * the chapter the page is in.
+ *
  * With these tags the Go side only loads data and draws the template: no
  * SetPageMargins, AddTOC, DrawHeader or DrawFooter calls are needed.
  *

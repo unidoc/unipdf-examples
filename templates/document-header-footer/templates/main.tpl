@@ -15,14 +15,16 @@
     </division>
 </footer>
 
-{{range .Chapters}}
+{{range $i, $chapter := .Chapters}}
+{{if $i}}<page-break></page-break>{{end}}
 <chapter margin="0 0 12 0">
     <chapter-heading font="helvetica-bold" font-size="16" color="#1f4e79" margin="0 0 10 0">{{.Title}}</chapter-heading>
     {{range .Paragraphs}}
     <paragraph text-align="justify" margin="0 0 8 0">{{.}}</paragraph>
     {{end}}
     {{range .Sections}}
-    <chapter margin="6 0 0 0">
+    <page-break></page-break>
+    <chapter>
         <chapter-heading font="helvetica-bold" font-size="12" color="#2e75b6" margin="0 0 6 0">{{.Title}}</chapter-heading>
         {{range .Paragraphs}}
         <paragraph text-align="justify" margin="0 0 8 0">{{.}}</paragraph>
