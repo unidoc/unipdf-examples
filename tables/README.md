@@ -11,3 +11,4 @@ The example explains how to create tables in your PDF reports. The examples vary
 - [pdf_tables_subtables.go](pdf_tables_subtables.go) The example showcases how you can create a table that has sub-tables inside of it. This feature will allow you produce complex tables that suit your needs. 
 - [pdf_tables_row_wrap.go](pdf_tables_row_wrap.go) The example showcases row wrapping across pages in creator tables, including excluding a single row from wrapping with `SetRowWrapDisabled`.
 - [pdf_tables_division_layout.go](pdf_tables_division_layout.go) This example showcases a masonry-like layout created using tables and divisions.
+- [pdf_tiling_pattern_cells.go](pdf_tiling_pattern_cells.go) The example showcases spreadsheet-style pattern fills in cell backgrounds, made with `WithColors`, where adjacent cells sharing a fill join without seams.
