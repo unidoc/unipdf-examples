@@ -6,7 +6,7 @@
         <text-chunk font="helvetica-bold" color="text">division </text-chunk>
         <text-chunk color="text">component is used to group a collection of components, stacking them vertically. Optionally, divisions can have configurable backgrounds. Basically, a background can be assigned to all supported components by including them a division.</text-chunk>
         <text-chunk color="text">The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<division>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<division>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -101,7 +101,7 @@
             <text-chunk color="text">A background can be added to a division by assigning it a </text-chunk>
             <text-chunk font="helvetica-bold" color="text">background </text-chunk>
             <text-chunk>component. The background component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<background>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<background>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 

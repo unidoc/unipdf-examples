@@ -13,7 +13,7 @@
         <text-chunk color="text">based on the user specified number of </text-chunk>
         <text-chunk font="helvetica-bold" color="text">columns</text-chunk>
         <text-chunk>. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<table>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<table>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -306,7 +306,7 @@
             <text-chunk color="text">the parent </text-chunk>
             <text-chunk font="helvetica-bold" color="text">table </text-chunk>
             <text-chunk color="text">has. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<table-cell>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<table-cell>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 

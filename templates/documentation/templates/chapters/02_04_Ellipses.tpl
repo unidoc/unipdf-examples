@@ -5,7 +5,7 @@
         <text-chunk color="text">Ellipses can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">ellipse </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<ellipse>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<ellipse>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>

@@ -5,7 +5,7 @@
         <text-chunk color="text">Lines can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">line </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<line>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<line>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
