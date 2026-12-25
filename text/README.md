@@ -6,6 +6,7 @@ The example explains how you can use UniPDF to perform a number of text manipula
 
 ### Generation
 - [pdf_cmyk_color.go](pdf_cmyk_color.go) The example showcase how to use CMYK color to colorize text.
+- [pdf_creator_default_font.go](pdf_creator_default_font.go) The example uses `Creator.SetDefaultFont` to replace the default Helvetica fonts with Roboto, so paragraphs, table cells, lists, chapter headings and the table of contents use it without a font set on each component.
 - [pdf_drop_caps.go](pdf_drop_caps.go) The example demonstrates drop caps functionality for `StyledParagraph`, including both traditional drop caps (DropCapsDrop) and inline drop caps (DropCapsInline) with various styling options.
 - [pdf_formatted_text.go](pdf_formatted_text.go) The example showcases the usage of styled paragraphs. The output is saved as styled_paragraph.pdf which illustrates some of the features of the creator.
 - [pdf_gradient_text.go](pdf_gradient_text.go) The example demonstrates filling text with linear and radial color gradients, including scoping a gradient to a single chunk of a `StyledParagraph`.
