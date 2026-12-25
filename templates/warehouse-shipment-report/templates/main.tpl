@@ -59,7 +59,7 @@
 
             <list-item>
                 <paragraph>
-                    <text-chunk>Product Name: {{ html .Product.Name }}</text-chunk>
+                    <text-chunk>Product Name: {{ .Product.Name }}</text-chunk>
                 </paragraph>
             </list-item>
         </list>
