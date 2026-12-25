@@ -7,3 +7,5 @@ objects can always be applied to the content stream directly.
 
 - [pdf_draw_shapes.go](pdf_draw_shapes.go) draws multiple shapes in a new PDF file.
 - [pdf_draw_lines.go](pdf_draw_lines.go) showcases the capabilities of creator lines.
+- [pdf_gradient_transparent_stops.go](pdf_gradient_transparent_stops.go) fades gradients to transparent over text and shapes drawn underneath.
+- [pdf_gradient_function_based.go](pdf_gradient_function_based.go) fills shapes with gradients computed by PostScript functions.
