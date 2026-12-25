@@ -293,7 +293,9 @@ if err := c.DrawTemplate(tpl, nil, tplOpts); err != nil {
         <text-chunk font="helvetica-bold" color="text">helper function map</text-chunk>
         <text-chunk color="text">. Arithmetic helpers take their operands in expression order. Formatting, string and data helpers take the value they act on last, so it can be piped in, as in </text-chunk>
         <text-chunk color="secondary">{{`{{.total | formatNumber 2}}`}}</text-chunk>
-        <text-chunk color="text">. Numeric arguments can be any Go integer or float type or a numeric string. Time arguments can be a time.Time or a string in RFC 3339 or 2006-01-02 form. A bad argument makes template execution fail with an error that names the template line. A helper function map entry with the name of a built-in helper replaces it.</text-chunk>
+        <text-chunk color="text">. Numeric arguments can be any Go integer or float type or a numeric string. Time arguments can be a time.Time or a string in RFC 3339 or 2006-01-02 form, optionally followed by a 15:04:05 time. A bad argument makes template execution fail with an error that names the template line. The output of every action is XML-escaped, so values with characters such as &amp; or &lt; can be printed as they are. The </text-chunk>
+        <text-chunk color="secondary">raw</text-chunk>
+        <text-chunk color="text"> helper writes its argument without escaping, for values that already hold template markup. A helper function map entry with the name of a built-in helper replaces it, except raw.</text-chunk>
     </paragraph>
 
     <table columns="3" column-widths="0.2 0.55 0.25" margin="0 0 5 0">

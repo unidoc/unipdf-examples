@@ -5,7 +5,7 @@
         <text-chunk color="text">Charts can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">chart </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<chart>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<chart>"}} </text-chunk>
         <text-chunk color="text">tag. The charts are created using </text-chunk>
         <text-chunk color="secondary">unichart</text-chunk>
         <text-chunk color="text">, our in-house charting library. For more information, please visit </text-chunk>

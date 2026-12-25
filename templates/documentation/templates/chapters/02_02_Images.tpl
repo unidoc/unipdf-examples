@@ -5,7 +5,7 @@
         <text-chunk color="text">Images can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">image </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<paragraph>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<paragraph>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>

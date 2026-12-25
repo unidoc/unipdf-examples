@@ -8,7 +8,6 @@ package main
 
 import (
 	"bytes"
-	"encoding/xml"
 	"image/color"
 	"io"
 	"log"
@@ -102,7 +101,7 @@ func drawContent(c *creator.Creator, tplOpts *creator.TemplateOptions) {
 
 	// Draw main content template.
 	data := map[string]interface{}{
-		"newline": "&#xA;",
+		"newline": "\n",
 	}
 
 	if err := c.DrawTemplate(mainTpl, data, tplOpts); err != nil {
@@ -129,7 +128,7 @@ func drawHeaders(c *creator.Creator, tplOpts *creator.TemplateOptions) {
 			"Date":       time.Now(),
 			"PageNum":    pageNum,
 			"TotalPages": totalPages,
-			"newline":    "&#xA;",
+			"newline":    "\n",
 		}
 
 		if err := block.DrawTemplate(c, tpl, data, tplOpts); err != nil {
@@ -277,7 +276,6 @@ func createTplOpts(c *creator.Creator) *creator.TemplateOptions {
 			return sum
 		},
 		"strToUpper": strings.ToUpper,
-		"xmlEscape":  xmlEscapeText,
 		"createLineChart": func(name string, points int, min, max float64) string {
 			chartMap[name] = createLineChart(points, min, max)
 			return name
@@ -348,16 +346,6 @@ func newImageFromFile(path string) (*model.Image, error) {
 	}
 
 	return img, nil
-}
-
-// xmlEscapeText XML escapes the specified text.
-func xmlEscapeText(text string) (string, error) {
-	b := bytes.NewBuffer(nil)
-	if err := xml.EscapeText(b, []byte(text)); err != nil {
-		return "", err
-	}
-
-	return b.String(), nil
 }
 
 // chartColors represents the collection of colors used by the chart components.

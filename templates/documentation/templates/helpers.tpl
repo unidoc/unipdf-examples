@@ -117,7 +117,7 @@
                     </table-cell>
                 </table>
                 <division margin="5 5 7 5">
-                    {{template "paragraph" dict "Font" "deja-vu-sans-mono" "VerticalTextAlign" "center" "FontSize" 6 "TextColor" "text" "Text" (xmlEscape .Code)}}
+                    {{template "paragraph" dict "Font" "deja-vu-sans-mono" "VerticalTextAlign" "center" "FontSize" 6 "TextColor" "text" "Text" .Code}}
                 </division>
             </division>
         </table-cell>
@@ -133,7 +133,7 @@
                         </table-cell>
                     </table>
                     <division margin="5 5 7 5">
-                        {{print $result}}
+                        {{raw $result}}
                     </division>
                 </division>
             </table-cell>

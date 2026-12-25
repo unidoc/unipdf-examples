@@ -7,7 +7,7 @@
         <text-chunk color="text">They are top-level components, the only valid parent a chapter can have is another chapter, thus making it a subchapter. </text-chunk>
         <text-chunk font="helvetica-bold" color="text">Chapters </text-chunk>
         <text-chunk color="text">automatically appear in the document's table of contents. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<chapter>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<chapter>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -92,7 +92,7 @@
             <text-chunk color="text">are used to display the title and optionally the number of a </text-chunk>
             <text-chunk font="helvetica-bold" color="text">chapter</text-chunk>
             <text-chunk color="text">. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<chapter-heading>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<chapter-heading>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 

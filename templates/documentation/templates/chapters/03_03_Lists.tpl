@@ -11,7 +11,7 @@
         <text-chunk color="text">and </text-chunk>
         <text-chunk font="helvetica-bold" color="text">list </text-chunk>
         <text-chunk color="text">components are supported as list items. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<list>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<list>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -114,7 +114,7 @@
             <text-chunk color="text">or </text-chunk>
             <text-chunk font="helvetica-bold" color="text">lists </text-chunk>
             <text-chunk color="text">. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<list-item>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<list-item>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 
@@ -132,7 +132,7 @@
             <text-chunk color="text">. By default, the list marker is the </text-chunk>
             <text-chunk font="helvetica-bold" color="text">bullet (`•`) </text-chunk>
             <text-chunk color="text">symbol. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<list-marker>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<list-marker>"}} </text-chunk>
             <text-chunk color="text">tag. The tag is supported by both the </text-chunk>
             <text-chunk font="helvetica-bold" color="text">list </text-chunk>
             <text-chunk color="text">and </text-chunk>

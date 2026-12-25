@@ -5,7 +5,7 @@
         <text-chunk color="text">Rectangles can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">rectangle </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{.newline}}{{xmlEscape "<rectangle>"}} </text-chunk>
+        <text-chunk color="secondary">{{.newline}}{{"<rectangle>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
