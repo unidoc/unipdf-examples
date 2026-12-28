@@ -52,6 +52,17 @@ func init() {
 const imageSize = 200
 
 func main() {
+	outputPath := "image_masks.pdf"
+	if err := buildPage(outputPath); err != nil {
+		fmt.Printf("Error: %v\n", err)
+		os.Exit(1)
+	}
+
+	fmt.Printf("Complete, see output file: %s\n", outputPath)
+}
+
+// buildPage draws the four mask panels on one page and writes the PDF.
+func buildPage(outputPath string) error {
 	c := creator.New()
 	c.NewPage()
 
@@ -59,30 +70,23 @@ func main() {
 	title.Append("Image masks").Style.FontSize = 20
 	title.SetPos(50, 40)
 	if err := c.Draw(title); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		return err
 	}
 
 	if err := softMask(c, 70, 100); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		return err
 	}
 	if err := stencilMask(c, 340, 100); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		return err
 	}
 	if err := colorKeyMask(c, 70, 420); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		return err
 	}
 	if err := optimizedAlphaMask(c, 340, 420); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		return err
 	}
 
-	if err := c.WriteToFile("image_masks.pdf"); err != nil {
-		fmt.Printf("Error: %v\n", err)
-	}
+	return c.WriteToFile(outputPath)
 }
 
 // softMask fades the image out towards its edges with a radial gradient mask.
