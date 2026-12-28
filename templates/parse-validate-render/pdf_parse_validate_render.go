@@ -10,6 +10,10 @@
  * only log become errors located at file:line:column, including a key missing
  * from map data. ValidateTemplate runs the same checks as RenderTemplate
  * without drawing anything, so each record is checked before it is rendered.
+ * Validate with the method that matches the render: the badges are rendered
+ * with Block.RenderTemplate, so they are checked with Block.ValidateTemplate.
+ * Creator.ValidateTemplate accepts tags such as <page-break> and <document>
+ * that a block rejects.
  *
  * This example renders conference badges from a list of records. Records that
  * fail validation are reported and skipped; the rest are drawn on one page.
@@ -102,12 +106,13 @@ func parseBadgeTemplate(c *creator.Creator) (*creator.ParsedTemplate, error) {
 
 // validateRecords validates the template against each record and returns the
 // records that passed and an error line for each that did not. Validation
-// draws nothing into the creator.
+// draws nothing into the block or the creator.
 func validateRecords(c *creator.Creator, pt *creator.ParsedTemplate, records []map[string]any) ([]map[string]any, []string) {
 	var valid []map[string]any
 	var problems []string
 	for _, rec := range records {
-		if err := c.ValidateTemplate(pt, rec); err != nil {
+		block := creator.NewBlock(badgeWidth, badgeHeight)
+		if err := block.ValidateTemplate(c, pt, rec); err != nil {
 			problems = append(problems, fmt.Sprintf("skipped %s: %v", rec["Name"], err))
 			continue
 		}
@@ -152,7 +157,8 @@ func checkDraftTemplate(c *creator.Creator) []string {
 	}
 
 	data := map[string]any{"Name": "Ana Lima", "Company": "Northwind"}
-	if err := c.ValidateTemplate(pt, data); err != nil {
+	block := creator.NewBlock(badgeWidth, badgeHeight)
+	if err := block.ValidateTemplate(c, pt, data); err != nil {
 		return []string{fmt.Sprintf("draft rejected: %v", err)}
 	}
 	return nil
