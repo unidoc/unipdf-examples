@@ -62,7 +62,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -88,7 +88,7 @@
         "AttrDescr" "The `padding` attribute allows setting a configurable amount of space inside the component, applied around its children. The background of the division is not affected by the padding attribute."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -121,7 +121,7 @@
             "AttrDescr" "The `fill-color` attribute sets the fill color of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}
@@ -156,7 +156,7 @@
             "AttrDescr" "The `border-color` attribute sets the border color of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}
@@ -176,7 +176,7 @@
             "AttrDescr" "The `border-radius` attribute sets the radius used when rendering the corners of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.5. Border Radius"
-            "AttrLink" "page(54, 0, 310)"
+            "AttrLink" "page(65, 0, 540)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "0"
         }}

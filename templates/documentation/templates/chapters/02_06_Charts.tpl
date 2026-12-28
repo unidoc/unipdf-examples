@@ -49,7 +49,7 @@
         "HideResult" true
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "5.0. Golang Interface"
-        "AttrLink" "page(56, 0, 60)"
+        "AttrLink" "page(67, 0, 55)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "empty string"
     }}
@@ -98,7 +98,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "HideResult" true
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"

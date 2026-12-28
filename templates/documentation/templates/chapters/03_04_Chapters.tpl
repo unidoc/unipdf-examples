@@ -77,7 +77,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "HideResult" true
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
@@ -108,7 +108,7 @@
             "AttrDescr" "The `font` attribute specifies the font used for rendering the chapter heading."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.1. Fonts"
-            "AttrLink" "page(46, 0, 130)"
+            "AttrLink" "page(56, 0, 135)"
             "AttrDefault" "helvetica"
             "HideResult" true
             "CodeBlocks" $codeBlocks
@@ -178,7 +178,7 @@
             "HideResult" true
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -193,7 +193,7 @@
             "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.4. Margin and Padding"
-            "AttrLink" "page(52, 0, 230)"
+            "AttrLink" "page(63, 0, 295)"
             "HideResult" true
             "CodeBlocks" $codeBlocks
             "AttrDefault" "0"

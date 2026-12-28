@@ -140,7 +140,7 @@ text</text-chunk>
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -237,7 +237,7 @@ text</text-chunk>
             "AttrDescr" "The `font` attribute specifies the font used for rendering the text chunk."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.1. Fonts"
-            "AttrLink" "page(46, 0, 130)"
+            "AttrLink" "page(56, 0, 135)"
             "AttrDefault" "helvetica"
             "CodeBlocks" $codeBlocks
         }}
@@ -291,7 +291,7 @@ text</text-chunk>
             "AttrDescr" "The `color` attribute is used to specify the text color."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -344,7 +344,7 @@ text</text-chunk>
             "AttrDescr" "The `underline-color` attribute configures the color of the decoration line."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "color of the text"
         }}
@@ -433,7 +433,7 @@ text</text-chunk>
             "AttrDescr" "The `outline-color` attribute is used to specify the color of the text outline. By default, outlines are not rendered. That behavior can be changed by specifying an appropriate `rendering-mode` value such as `fill-stroke`."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}

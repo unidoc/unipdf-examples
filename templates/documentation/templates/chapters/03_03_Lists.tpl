@@ -68,7 +68,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -199,7 +199,7 @@
             <text-chunk>are basically </text-chunk>
             <text-chunk font="helvetica-bold">text chunks </text-chunk>
             <text-chunk>so they share the same attributes. Please see chapter </text-chunk>
-            <text-chunk link="page(7, 0, 50)">2.1.1. Text Chunks</text-chunk>
+            <text-chunk link="page(8, 0, 45)">2.1.1. Text Chunks</text-chunk>
             <text-chunk> in order to see the full list of supported attributes.</text-chunk>
         </paragraph>
     </chapter>

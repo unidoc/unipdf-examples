@@ -29,7 +29,7 @@
         "AttrDescr" "The `src` attribute is used to specify the source of the image. The source image can be specified by path in the template, in which case it will be loaded, or it can be specified by name if the image is loaded in the image map of the options used to draw the template."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.2. Images"
-        "AttrLink" "page(48, 0, 150)"
+        "AttrLink" "page(58, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "empty string"
     }}
@@ -109,7 +109,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}

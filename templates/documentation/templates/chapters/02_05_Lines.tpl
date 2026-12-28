@@ -48,7 +48,7 @@
         "AttrDescr" "The `color` attribute sets the color of the line."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.3. Colors"
-        "AttrLink" "page(49, 0, 50)"
+        "AttrLink" "page(59, 0, 265)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "#000000"
     }}
@@ -129,7 +129,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
