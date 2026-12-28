@@ -147,6 +147,8 @@ func colorKeyMask(c *creator.Creator, x, y float64) error {
 		return err
 	}
 	// One [min max] pair per component, in raw 8-bit sample values: R, G, B.
+	// Color keying is unreliable on JPEG sources, because lossy compression
+	// shifts the sample values around the key color.
 	if err := img.SetColorKeyMask([]int{0, 10, 245, 255, 0, 10}); err != nil {
 		return err
 	}
