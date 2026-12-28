@@ -15,7 +15,7 @@ require (
 	github.com/unidoc/go-xmp v1.1.0
 	github.com/unidoc/pkcs7 v0.5.0
 	github.com/unidoc/unichart v0.5.2
-	github.com/unidoc/unipdf/v5 v5.3.0
+	github.com/unidoc/unipdf/v5 v5.4.0
 	golang.org/x/crypto v0.55.0
 	golang.org/x/image v0.45.0
 	golang.org/x/text v0.41.0
@@ -51,8 +51,8 @@ require (
 	github.com/unidoc/freetype v0.2.5 // indirect
 	github.com/unidoc/garabic v0.0.0-20220702200334-8c7cb25baa11 // indirect
 	github.com/unidoc/timestamp v0.0.0-20200412005513-91597fd3793a // indirect
-	github.com/unidoc/typesetting v0.1.1 // indirect
-	github.com/unidoc/unitype v0.5.1 // indirect
+	github.com/unidoc/typesetting v0.4.0 // indirect
+	github.com/unidoc/unitype v0.6.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.71.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.71.0 // indirect

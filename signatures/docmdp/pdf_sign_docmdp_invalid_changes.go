@@ -12,7 +12,6 @@ import (
 	"crypto/rsa"
 	"crypto/x509"
 	"crypto/x509/pkix"
-	"errors"
 	"fmt"
 	"log"
 	"math/big"
@@ -113,20 +112,14 @@ func ValidateFile(inputPath string) error {
 		log.Fatalf("Fail: %v\n", err)
 	}
 
-	perms := reader.GetPerms()
-	if perms == nil || perms.DocMDP == nil {
-		return errors.New("unexpected perms object")
-	}
-	docMDPPerm, ok := perms.DocMDP.GetDocMDPPermission()
-	if !ok {
-		return errors.New("unexpected docMDP object")
-	}
-
 	inner_handler, err := sighandler.NewAdobePKCS7Detached(nil, nil)
 	if err != nil {
 		return err
 	}
-	handlerDocMdp, err := sighandler.NewDocMDPHandler(inner_handler, docMDPPerm)
+	// Validation enforces the stricter of this level and the /P the
+	// certifying signature was signed with. mdp.NoRestrictions enforces the
+	// certified level as is.
+	handlerDocMdp, err := sighandler.NewDocMDPHandler(inner_handler, mdp.FillFormsAndAnnots)
 	if err != nil {
 		return err
 	}

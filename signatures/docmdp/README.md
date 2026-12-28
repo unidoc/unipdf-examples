@@ -12,14 +12,20 @@ allowed in later revisions. The permission is one of:
   annotations.
 
 A document can have only one DocMDP signature, and it must be the first
-signature. To check later revisions against the permission, read it from the
-document with `reader.GetPerms().DocMDP.GetDocMDPPermission()` and pass it to
-`sighandler.NewDocMDPHandler`, wrapping the inner handler. The handler
-enforces the permission it is given, not the document's /P, so a looser value
-would accept changes the document forbids. A disallowed change
-leaves the signed bytes intact, but the handler reports the signature as
-invalid and lists the changes in `SignatureValidationResult.DiffResults`. All
-examples sign with a generated key pair, so they run offline.
+signature. To check later revisions against the permission, wrap the inner
+handler with `sighandler.NewDocMDPHandler` and pass the level your application
+requires. Validation enforces the stricter of that level and the /P stored in
+the signed revision of the certifying signature, so a looser value cannot
+accept changes the certification forbids. Pass `mdp.NoRestrictions` to enforce
+the certified level as is. There is no need to read the level back with
+`reader.GetPerms().DocMDP.GetDocMDPPermission()`: that returns what the latest
+revision says, and a later revision that rewrites /Perms or the signature's /P
+is itself reported as a disallowed change.
+
+A disallowed change leaves the signed bytes intact, but the handler reports the
+signature as invalid and lists the changes in
+`SignatureValidationResult.DiffResults`. All examples sign with a generated key
+pair, so they run offline.
 
 ## pdf_sign_docmdp.go
 
