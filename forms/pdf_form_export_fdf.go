@@ -2,9 +2,10 @@
  * Exporting form field values to an FDF file and filling a blank form from it.
  *
  * fdf.NewFromReader collects the value of every terminal field of a filled
- * form and records the source document's /ID. Each field becomes one /T
- * (fully qualified name) and /V (value) pair: text as a PDF text string,
- * check box and radio button states as names, multi-select values as arrays.
+ * form and records the source document's /ID when the source has one. Each
+ * field becomes one /T (fully qualified name) and /V (value) pair: text as a
+ * PDF text string, check box and radio button states as names, multi-select
+ * values as arrays.
  * Fields without a value and signature fields are left out.
  * SetSourceFile records which PDF the data belongs to (/F), and WriteToFile
  * writes the file.
@@ -66,13 +67,13 @@ func main() {
 // exportFDF writes the field values of the form in `filledPath` to `fdfPath`,
 // naming `formPath` as the form the data belongs to.
 func exportFDF(filledPath, formPath, fdfPath string) error {
-	reader, f, err := model.NewPdfReaderFromFile(filledPath, nil)
+	pdfReader, f, err := model.NewPdfReaderFromFile(filledPath, nil)
 	if err != nil {
 		return err
 	}
 	defer f.Close()
 
-	data, err := fdf.NewFromReader(reader)
+	data, err := fdf.NewFromReader(pdfReader)
 	if err != nil {
 		return err
 	}
@@ -122,7 +123,7 @@ func fillFromFDF(blankPath, fdfPath, outputPath string) error {
 		return err
 	}
 
-	reader, f, err := model.NewPdfReaderFromFile(blankPath, nil)
+	pdfReader, f, err := model.NewPdfReaderFromFile(blankPath, nil)
 	if err != nil {
 		return err
 	}
@@ -130,13 +131,13 @@ func fillFromFDF(blankPath, fdfPath, outputPath string) error {
 
 	// Fill the fields and regenerate their appearance streams.
 	appearance := annotator.FieldAppearance{OnlyIfMissing: false, RegenerateTextFields: true}
-	if err := reader.AcroForm.FillWithAppearance(data, appearance); err != nil {
+	if err := pdfReader.AcroForm.FillWithAppearance(data, appearance); err != nil {
 		return err
 	}
 
-	writer, err := reader.ToWriter(nil)
+	pdfWriter, err := pdfReader.ToWriter(nil)
 	if err != nil {
 		return err
 	}
-	return writer.WriteToFile(outputPath)
+	return pdfWriter.WriteToFile(outputPath)
 }

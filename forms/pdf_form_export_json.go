@@ -12,6 +12,10 @@
  * written to a file, loaded back with fjson.LoadFromJSONFile and filled into
  * a blank copy of the form, which stays editable.
  *
+ * A multi-select choice value is exported as an empty string and skipped on
+ * fill, so it does not survive the JSON round trip. The FDF export in
+ * pdf_form_export_fdf.go keeps it.
+ *
  * Run as: go run pdf_form_export_json.go
  */
 
@@ -64,17 +68,17 @@ func main() {
 // listFieldValues prints the name, field type and raw value of every
 // terminal field in `inputPath`.
 func listFieldValues(inputPath string) error {
-	reader, f, err := model.NewPdfReaderFromFile(inputPath, nil)
+	pdfReader, f, err := model.NewPdfReaderFromFile(inputPath, nil)
 	if err != nil {
 		return err
 	}
 	defer f.Close()
 
-	if reader.AcroForm == nil {
+	if pdfReader.AcroForm == nil {
 		return fmt.Errorf("%s has no form", inputPath)
 	}
 
-	for _, fv := range reader.AcroForm.AllFieldValues() {
+	for _, fv := range pdfReader.AcroForm.AllFieldValues() {
 		var kind string
 		switch fv.Field.GetContext().(type) {
 		case *model.PdfFieldText:
@@ -126,7 +130,7 @@ func fillFromJSON(blankPath, jsonPath, outputPath string) error {
 		return err
 	}
 
-	reader, f, err := model.NewPdfReaderFromFile(blankPath, nil)
+	pdfReader, f, err := model.NewPdfReaderFromFile(blankPath, nil)
 	if err != nil {
 		return err
 	}
@@ -134,13 +138,13 @@ func fillFromJSON(blankPath, jsonPath, outputPath string) error {
 
 	// Fill the fields and regenerate their appearance streams.
 	appearance := annotator.FieldAppearance{OnlyIfMissing: false, RegenerateTextFields: true}
-	if err := reader.AcroForm.FillWithAppearance(data, appearance); err != nil {
+	if err := pdfReader.AcroForm.FillWithAppearance(data, appearance); err != nil {
 		return err
 	}
 
-	writer, err := reader.ToWriter(nil)
+	pdfWriter, err := pdfReader.ToWriter(nil)
 	if err != nil {
 		return err
 	}
-	return writer.WriteToFile(outputPath)
+	return pdfWriter.WriteToFile(outputPath)
 }
