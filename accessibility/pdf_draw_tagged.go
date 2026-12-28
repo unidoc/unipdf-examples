@@ -52,27 +52,27 @@ func main() {
 	c.SetLanguage("en-US")
 	c.AddTOC = true
 
-	// The program owns the structure tree: Document > [Sect, Sect].
+	// The program owns the structure tree: Document > [TOC, Sect, Sect].
 	structTreeRoot := model.NewStructTreeRoot()
 	doc := newElement(model.StructureTypeDocument)
 	structTreeRoot.AddKDict(doc)
 	c.SetStructTreeRoot(structTreeRoot)
 
-	overview := newElement(model.StructureTypeSection)
-	doc.AddKChild(overview)
-	products := newElement(model.StructureTypeSection)
-	doc.AddKChild(products)
-
-	// A chapter with a long paragraph that wraps onto the next page.
+	// A chapter with a long paragraph that wraps onto the next page. The
+	// chapter writes its own Sect, and the TOC goes under the parent of the
+	// first tagged component, so both land directly under Document.
 	ch := c.NewChapter("Overview")
 	p := c.NewStyledParagraph()
 	p.SetText(strings.Repeat("Sales grew in every region this quarter, led by the new product line. ", 120))
 	if err := ch.Add(p); err != nil {
 		log.Fatalf("Error adding paragraph: %v", err)
 	}
-	if _, err := c.DrawTagged(ch, overview); err != nil {
+	if _, err := c.DrawTagged(ch, doc); err != nil {
 		log.Fatalf("Error drawing chapter: %v", err)
 	}
+
+	products := newElement(model.StructureTypeSection)
+	doc.AddKChild(products)
 
 	// A table that runs over two pages. Its element is returned, so the
 	// language is set on the Table element the creator writes.
