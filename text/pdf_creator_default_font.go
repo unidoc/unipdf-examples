@@ -19,7 +19,7 @@
 package main
 
 import (
-	"fmt"
+	"log"
 	"os"
 
 	"github.com/unidoc/unipdf/v5/common/license"
@@ -42,34 +42,29 @@ func main() {
 	c.AddTOC = true
 
 	if err := setDefaultFonts(c); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	ch := c.NewChapter("Default fonts")
 
 	if err := addParagraphs(c, ch); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := addTable(c, ch); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := addList(c, ch); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := c.Draw(ch); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := c.WriteToFile("creator_default_font.pdf"); err != nil {
-		fmt.Printf("Error: %v\n", err)
+		log.Fatal(err)
 	}
 }
 
