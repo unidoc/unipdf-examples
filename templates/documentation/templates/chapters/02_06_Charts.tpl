@@ -130,7 +130,7 @@
         <chart height="300" src="{{$src}}"></chart>
     </division>
 
-    <division margin="-50 0 0 0" enable-page-wrap="false">
+    <division enable-page-wrap="false">
         {{template "paragraph" dict "TextAlign" "center" "Font" "helvetica-bold" "Text" "Stacked Bar Chart"}}
         {{$src := createStackedBarChart "stacked-bar-chart-1"
             (createStackedBar "Q1" (dict "42K" 42. "48K" 48.0 "46K" 46.0 "32K" 32.0))
@@ -138,7 +138,7 @@
             (createStackedBar "Q3" (dict "47K" 47. "55K" 55.0 "58K" 58.0 "54K" 54.0))
             (createStackedBar "Q4" (dict "60K" 60. "74K" 74.0 "70K" 70.0 "46K" 46.0))
         }}
-        <chart height="200" src="{{$src}}" margin="-15 20 0 0"></chart>
+        <chart height="200" src="{{$src}}" margin="0 20 0 0"></chart>
     </division>
 
     <paragraph margin="-30 0 20 0">
