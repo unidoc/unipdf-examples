@@ -33,6 +33,7 @@ import (
 	"os"
 
 	"github.com/unidoc/unipdf/v5/common/license"
+	"github.com/unidoc/unipdf/v5/core"
 	"github.com/unidoc/unipdf/v5/creator"
 	"github.com/unidoc/unipdf/v5/model"
 )
@@ -179,13 +180,16 @@ func optimizedAlphaMask(c *creator.Creator, x, y float64) error {
 	if err != nil {
 		return err
 	}
+	// Without an explicit encoder OptimizeAlphaMask stores the image with
+	// Flate, which makes this image about 40 times larger than with DCT.
+	img.SetEncoder(core.NewDCTEncoder())
 
 	// OptimizeAlphaMask returns false and leaves the image unchanged when any
 	// alpha value is between 0 and 255.
 	if !img.OptimizeAlphaMask() {
 		return fmt.Errorf("alpha channel is not binary")
 	}
-	fmt.Printf("Alpha channel: %d bytes as an 8-bit SMask, %d bytes as a 1-bit stencil\n",
+	fmt.Printf("Alpha channel, uncompressed: %d bytes as an 8-bit SMask, %d bytes as a 1-bit stencil\n",
 		len(modelImg.AlphaData()), (modelImg.Width+7)/8*modelImg.Height)
 
 	return drawPanel(c, img, x, y, "OptimizeAlphaMask: binary alpha as a stencil")
