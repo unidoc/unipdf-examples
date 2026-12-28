@@ -17,7 +17,7 @@
 package main
 
 import (
-	"fmt"
+	"log"
 	"os"
 
 	"github.com/unidoc/unipdf/v5/common/license"
@@ -38,22 +38,19 @@ func main() {
 	c.SetPageMargins(50, 50, 50, 50)
 
 	if err := ruledLedger(c); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := mixedSides(c); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := removedEdge(c); err != nil {
-		fmt.Printf("Error: %v\n", err)
-		return
+		log.Fatal(err)
 	}
 
 	if err := c.WriteToFile("unipdf-grid-cell-borders.pdf"); err != nil {
-		fmt.Printf("Error: %v\n", err)
+		log.Fatal(err)
 	}
 }
 
