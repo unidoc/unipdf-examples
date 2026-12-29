@@ -8,10 +8,6 @@
  * set on a single chunk is centered on that chunk, while a color shared across
  * the paragraph spans the whole paragraph.
  *
- * NOTE: the bundled image renderer does not yet paint pattern-filled text and
- * falls back to solid black. The generated file itself is correct and displays
- * the gradient in PDF viewers.
- *
  * Run as: go run pdf_gradient_text.go
  */
 
