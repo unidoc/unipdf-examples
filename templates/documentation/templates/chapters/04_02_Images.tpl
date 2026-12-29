@@ -39,7 +39,7 @@
 
     <paragraph margin="10 0">
         <text-chunk color="text">Please see chapter </text-chunk>
-        <text-chunk link="page(56)">5. Golang Interface </text-chunk>
+        <text-chunk link="page(67)">5. Golang Interface </text-chunk>
         <text-chunk color="text">for examples of how to use the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">image map</text-chunk>
         <text-chunk color="text">.</text-chunk>

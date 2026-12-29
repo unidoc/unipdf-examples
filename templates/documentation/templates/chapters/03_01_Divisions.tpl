@@ -6,7 +6,7 @@
         <text-chunk font="helvetica-bold" color="text">division </text-chunk>
         <text-chunk color="text">component is used to group a collection of components, stacking them vertically. Optionally, divisions can have configurable backgrounds. Basically, a background can be assigned to all supported components by including them a division.</text-chunk>
         <text-chunk color="text">The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<division>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<division>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -62,7 +62,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -88,7 +88,7 @@
         "AttrDescr" "The `padding` attribute allows setting a configurable amount of space inside the component, applied around its children. The background of the division is not affected by the padding attribute."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -101,7 +101,7 @@
             <text-chunk color="text">A background can be added to a division by assigning it a </text-chunk>
             <text-chunk font="helvetica-bold" color="text">background </text-chunk>
             <text-chunk>component. The background component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<background>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<background>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 
@@ -121,7 +121,7 @@
             "AttrDescr" "The `fill-color` attribute sets the fill color of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}
@@ -156,7 +156,7 @@
             "AttrDescr" "The `border-color` attribute sets the border color of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}
@@ -176,7 +176,7 @@
             "AttrDescr" "The `border-radius` attribute sets the radius used when rendering the corners of the division background."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.5. Border Radius"
-            "AttrLink" "page(54, 0, 310)"
+            "AttrLink" "page(65, 0, 540)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "0"
         }}

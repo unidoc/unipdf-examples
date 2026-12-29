@@ -33,3 +33,6 @@ Documentation PDF file: [unipdf-templates-documentation.pdf](documentation/unipd
 - [Sample log book document](log-book-report): showcases the usage of creator templates by creating a sample
 log book document.
 - [Sample Warehouse Shipment Report](warehouse-shipment-report): showcases the usage of creator templates by creating a sample warehouse shipment report.
+- [Parse Once, Validate and Render Many Times](parse-validate-render): parses a template once in strict mode, validates it against each record and renders the valid ones into blocks with `Block.RenderTemplate`.
+- [Document Settings, Contents, Header and Footer](document-header-footer): sets page size, margins, title, table of contents, header and footer from the template with the `<document>`, `<toc>`, `<header>` and `<footer>` tags.
+- [SVG, Grids and Shapes](svg-grid-shapes): draws `<svg>`, `<grid>` and shape tags with fonts, images and subtemplates read from an `embed.FS`, and a placeholder for a missing image.
