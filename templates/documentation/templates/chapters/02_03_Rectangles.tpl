@@ -5,7 +5,7 @@
         <text-chunk color="text">Rectangles can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">rectangle </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{.newline}}{{xmlEscape "<rectangle>"}} </text-chunk>
+        <text-chunk color="secondary">{{.newline}}{{"<rectangle>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -61,7 +61,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -97,7 +97,7 @@
         "AttrDescr" "The `fill-color` attribute sets the fill color of the rectangle."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.3. Colors"
-        "AttrLink" "page(49, 0, 50)"
+        "AttrLink" "page(59, 0, 265)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "#ffffff"
     }}
@@ -134,7 +134,7 @@
         "AttrDescr" "The `border-color` attribute sets the border color of the rectangle."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.3. Colors"
-        "AttrLink" "page(49, 0, 50)"
+        "AttrLink" "page(59, 0, 265)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "#000000"
     }}
@@ -160,7 +160,7 @@
         "AttrDescr" "The `border-radius` attribute sets the radius used when rendering the corners of the rectangle."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.5. Border Radius"
-        "AttrLink" "page(54, 0, 310)"
+        "AttrLink" "page(65, 0, 540)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}

@@ -5,7 +5,7 @@
         <text-chunk color="text">Charts can be rendered using the </text-chunk>
         <text-chunk font="helvetica-bold" color="text">chart </text-chunk>
         <text-chunk color="text">component. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<chart>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<chart>"}} </text-chunk>
         <text-chunk color="text">tag. The charts are created using </text-chunk>
         <text-chunk color="secondary">unichart</text-chunk>
         <text-chunk color="text">, our in-house charting library. For more information, please visit </text-chunk>
@@ -49,7 +49,7 @@
         "HideResult" true
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "5.0. Golang Interface"
-        "AttrLink" "page(56, 0, 60)"
+        "AttrLink" "page(67, 0, 55)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "empty string"
     }}
@@ -98,7 +98,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "HideResult" true
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
@@ -130,7 +130,7 @@
         <chart height="300" src="{{$src}}"></chart>
     </division>
 
-    <division margin="-50 0 0 0" enable-page-wrap="false">
+    <division enable-page-wrap="false">
         {{template "paragraph" dict "TextAlign" "center" "Font" "helvetica-bold" "Text" "Stacked Bar Chart"}}
         {{$src := createStackedBarChart "stacked-bar-chart-1"
             (createStackedBar "Q1" (dict "42K" 42. "48K" 48.0 "46K" 46.0 "32K" 32.0))
@@ -138,7 +138,7 @@
             (createStackedBar "Q3" (dict "47K" 47. "55K" 55.0 "58K" 58.0 "54K" 54.0))
             (createStackedBar "Q4" (dict "60K" 60. "74K" 74.0 "70K" 70.0 "46K" 46.0))
         }}
-        <chart height="200" src="{{$src}}" margin="-15 20 0 0"></chart>
+        <chart height="200" src="{{$src}}" margin="0 20 0 0"></chart>
     </division>
 
     <paragraph margin="-30 0 20 0">
