@@ -19,6 +19,7 @@ import (
 
 	"github.com/unidoc/unipdf/v5/common"
 	"github.com/unidoc/unipdf/v5/common/license"
+	"github.com/unidoc/unipdf/v5/core"
 	"github.com/unidoc/unipdf/v5/creator"
 )
 
@@ -59,6 +60,29 @@ func main() {
 			"formatTime": func(val, format string) string {
 				t, _ := time.Parse("2006-01-02T15:04:05", val)
 				return t.Format(format)
+			},
+			// Copies the map so that cells do not share properties.
+			"extendDict": func(m map[string]interface{}, params ...interface{}) (map[string]interface{}, error) {
+				lenParams := len(params)
+				if lenParams%2 != 0 {
+					return nil, core.ErrRangeError
+				}
+
+				out := make(map[string]interface{}, len(m)+lenParams/2)
+				for key, val := range m {
+					out[key] = val
+				}
+
+				for i := 0; i < lenParams; i += 2 {
+					key, ok := params[i].(string)
+					if !ok {
+						return nil, core.ErrTypeError
+					}
+
+					out[key] = params[i+1]
+				}
+
+				return out, nil
 			},
 		},
 	}

@@ -12,6 +12,7 @@ The example explains how you can use UniPDF to perform a number of text manipula
 - [pdf_highlight_text.go](pdf_highlight_text.go) The example demonstrates how to highlight target text inside a PDF file.
 - [pdf_insert_text.go](pdf_insert_text.go) The example showcases how to insert text to a specific page, location in a PDF file. If unsure about position, try getting the dimensions of a PDF with pdf/pages/pdf_page_info.go first or start with 0,0 (upper left corner) and increase to move right, down.
 - [pdf_text_color.go](pdf_text_color.go) The example showcase how to use RGB and CMYK color to colorize text.
+- [pdf_tiling_pattern_text.go](pdf_tiling_pattern_text.go) The example demonstrates filling text with tiling patterns, including a rotated paragraph and a `StyledParagraph` that mixes pattern and solid chunks.
 - [pdf_using_unicode_font.go](pdf_using_unicode_font.go) The example illustrates how to use composite font (CJK font) file to render a text and subset the font to create a small output file.
 
 ### Extraction or modifying PDF
