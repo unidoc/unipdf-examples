@@ -10,9 +10,13 @@
  *                         (default 256 MiB).
  *   MaxDecodedPageSize    bytes one page may decode to together while its
  *                         content is read, rendered or extracted (default 1 GiB,
- *                         cannot be turned off).
+ *                         cannot be turned off). Form XObject content does not
+ *                         count toward it.
  *   MaxDecodedTotalSize   bytes all decodes of the reader may produce together
  *                         (off by default).
+ *
+ * A page that draws many form XObjects is bounded only per stream unless the
+ * total limit is set, so set MaxDecodedTotalSize as well for untrusted input.
  *
  * core.SetDefaultMaxDecodedStreamSize and core.SetDefaultMaxDecodedPageSize
  * change the defaults for the whole process. Every trip returns an error that
@@ -63,7 +67,7 @@ func main() {
 	input, err := buildInflatingPdf()
 	if err != nil {
 		fmt.Printf("Error: %v\n", err)
-		return
+		os.Exit(1)
 	}
 	fmt.Printf("Input PDF: %d bytes, page content decodes to 6 MiB\n", len(input))
 
@@ -72,7 +76,7 @@ func main() {
 		name string
 		opts model.ReaderOpts
 	}{
-		{"fits", model.ReaderOpts{MaxDecodedStreamSize: 4 * mib, MaxDecodedPageSize: 8 * mib}},
+		{"fits", model.ReaderOpts{MaxDecodedStreamSize: 4 * mib, MaxDecodedPageSize: 8 * mib, MaxDecodedTotalSize: 16 * mib}},
 		{"stream limit", model.ReaderOpts{MaxDecodedStreamSize: 1 * mib}},
 		{"page limit", model.ReaderOpts{MaxDecodedStreamSize: 4 * mib, MaxDecodedPageSize: 5 * mib}},
 		{"total limit", model.ReaderOpts{MaxDecodedStreamSize: 4 * mib, MaxDecodedTotalSize: 5 * mib}},
@@ -84,11 +88,12 @@ func main() {
 		switch {
 		case err == nil:
 			fmt.Println("  processed")
-		case errors.Is(err, core.ErrDecodedSizeLimitExceeded):
+		case errors.Is(err, core.ErrDecodedSizeLimitExceeded) && tc.name != "fits":
 			// The file asked for more decoding than this service allows.
 			fmt.Printf("  rejected, decode limit: %v\n", err)
 		default:
 			fmt.Printf("  failed: %v\n", err)
+			os.Exit(1)
 		}
 	}
 }
