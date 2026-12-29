@@ -18,11 +18,11 @@
     {{$font := "helvetica"}}
 
     {{if .Item.Action}}
-        {{$text = html .Item.Action}}
+        {{$text = .Item.Action}}
         {{$align = "center"}}
         {{$font = "helvetica-bold"}}
     {{else}}
-        {{$text = html .Item.DisplayText}}
+        {{$text = .Item.DisplayText}}
     {{end}}
 
     {{$borderBottomWidth := 0}}

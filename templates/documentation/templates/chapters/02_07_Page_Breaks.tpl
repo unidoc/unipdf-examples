@@ -5,7 +5,7 @@
         <text-chunk color="text">The </text-chunk>
         <text-chunk font="helvetica-bold" color="text">page break </text-chunk>
         <text-chunk color="text">component has a single purpose and that is to end the current page and start a new one. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<page-break>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<page-break>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>

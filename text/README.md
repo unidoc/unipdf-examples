@@ -6,12 +6,14 @@ The example explains how you can use UniPDF to perform a number of text manipula
 
 ### Generation
 - [pdf_cmyk_color.go](pdf_cmyk_color.go) The example showcase how to use CMYK color to colorize text.
+- [pdf_creator_default_font.go](pdf_creator_default_font.go) The example uses `Creator.SetDefaultFont` to replace the default Helvetica fonts with Roboto, so paragraphs, table cells, lists, chapter headings and the table of contents use it without a font set on each component.
 - [pdf_drop_caps.go](pdf_drop_caps.go) The example demonstrates drop caps functionality for `StyledParagraph`, including both traditional drop caps (DropCapsDrop) and inline drop caps (DropCapsInline) with various styling options.
 - [pdf_formatted_text.go](pdf_formatted_text.go) The example showcases the usage of styled paragraphs. The output is saved as styled_paragraph.pdf which illustrates some of the features of the creator.
 - [pdf_gradient_text.go](pdf_gradient_text.go) The example demonstrates filling text with linear and radial color gradients, including scoping a gradient to a single chunk of a `StyledParagraph`.
 - [pdf_highlight_text.go](pdf_highlight_text.go) The example demonstrates how to highlight target text inside a PDF file.
 - [pdf_insert_text.go](pdf_insert_text.go) The example showcases how to insert text to a specific page, location in a PDF file. If unsure about position, try getting the dimensions of a PDF with pdf/pages/pdf_page_info.go first or start with 0,0 (upper left corner) and increase to move right, down.
 - [pdf_text_color.go](pdf_text_color.go) The example showcase how to use RGB and CMYK color to colorize text.
+- [pdf_tiling_pattern_text.go](pdf_tiling_pattern_text.go) The example demonstrates filling text with tiling patterns, including a rotated paragraph and a `StyledParagraph` that mixes pattern and solid chunks.
 - [pdf_using_unicode_font.go](pdf_using_unicode_font.go) The example illustrates how to use composite font (CJK font) file to render a text and subset the font to create a small output file.
 
 ### Extraction or modifying PDF

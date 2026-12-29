@@ -13,7 +13,7 @@
         <text-chunk color="text">based on the user specified number of </text-chunk>
         <text-chunk font="helvetica-bold" color="text">columns</text-chunk>
         <text-chunk>. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<table>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<table>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -203,7 +203,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -306,7 +306,7 @@
             <text-chunk color="text">the parent </text-chunk>
             <text-chunk font="helvetica-bold" color="text">table </text-chunk>
             <text-chunk color="text">has. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<table-cell>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<table-cell>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 
@@ -602,7 +602,7 @@
             "AttrDescr" "The `border-color` attribute sets the color of the cell border."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -622,7 +622,7 @@
             "AttrDescr" "The `border-color-left` attribute sets the color of the left cell border."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -642,7 +642,7 @@
             "AttrDescr" "The `border-color-right` attribute sets the color of the right cell border."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -662,7 +662,7 @@
             "AttrDescr" "The `border-color-top` attribute sets the color of the top cell border."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -682,7 +682,7 @@
             "AttrDescr" "The `border-color-bottom` attribute sets the color of the bottom cell border."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#000000"
         }}
@@ -732,7 +732,7 @@
             "AttrDescr" "The `background-color` attribute sets the background color of the cell."
             "AttrLinkDescr" "For more information see chapter "
             "AttrLinkText" "4.3. Colors"
-            "AttrLink" "page(49, 0, 50)"
+            "AttrLink" "page(59, 0, 265)"
             "CodeBlocks" $codeBlocks
             "AttrDefault" "#ffffff"
         }}

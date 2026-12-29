@@ -11,7 +11,7 @@
         <text-chunk color="text">and </text-chunk>
         <text-chunk font="helvetica-bold" color="text">list </text-chunk>
         <text-chunk color="text">components are supported as list items. The component is represented in templates using the </text-chunk>
-        <text-chunk color="secondary">{{xmlEscape "<list>"}} </text-chunk>
+        <text-chunk color="secondary">{{"<list>"}} </text-chunk>
         <text-chunk color="text">tag.</text-chunk>
         <text-chunk color="text">{{.newline}}{{.newline}}</text-chunk>
     </paragraph>
@@ -68,7 +68,7 @@
         "AttrDescr" "The `margin` attribute allows setting a configurable amount of space around the component."
         "AttrLinkDescr" "For more information see chapter "
         "AttrLinkText" "4.4. Margin and Padding"
-        "AttrLink" "page(52, 0, 230)"
+        "AttrLink" "page(63, 0, 295)"
         "CodeBlocks" $codeBlocks
         "AttrDefault" "0"
     }}
@@ -114,7 +114,7 @@
             <text-chunk color="text">or </text-chunk>
             <text-chunk font="helvetica-bold" color="text">lists </text-chunk>
             <text-chunk color="text">. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<list-item>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<list-item>"}} </text-chunk>
             <text-chunk color="text">tag.</text-chunk>
         </paragraph>
 
@@ -132,7 +132,7 @@
             <text-chunk color="text">. By default, the list marker is the </text-chunk>
             <text-chunk font="helvetica-bold" color="text">bullet (`•`) </text-chunk>
             <text-chunk color="text">symbol. The component is represented in templates using the </text-chunk>
-            <text-chunk color="secondary">{{xmlEscape "<list-marker>"}} </text-chunk>
+            <text-chunk color="secondary">{{"<list-marker>"}} </text-chunk>
             <text-chunk color="text">tag. The tag is supported by both the </text-chunk>
             <text-chunk font="helvetica-bold" color="text">list </text-chunk>
             <text-chunk color="text">and </text-chunk>
@@ -199,7 +199,7 @@
             <text-chunk>are basically </text-chunk>
             <text-chunk font="helvetica-bold">text chunks </text-chunk>
             <text-chunk>so they share the same attributes. Please see chapter </text-chunk>
-            <text-chunk link="page(7, 0, 50)">2.1.1. Text Chunks</text-chunk>
+            <text-chunk link="page(8, 0, 45)">2.1.1. Text Chunks</text-chunk>
             <text-chunk> in order to see the full list of supported attributes.</text-chunk>
         </paragraph>
     </chapter>

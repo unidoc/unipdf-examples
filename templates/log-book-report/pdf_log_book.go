@@ -101,9 +101,6 @@ func main() {
 			"getSlice": func(s string) []string {
 				return strings.Split(s, ",")
 			},
-			"htmlescaper": func(value string) string {
-				return template.HTMLEscaper(value)
-			},
 		},
 	}
 
